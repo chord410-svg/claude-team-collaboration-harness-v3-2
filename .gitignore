@@ -1,0 +1,27 @@
+.DS_Store
+
+# Local env and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Runtime state and local collaboration artifacts
+cards/CARD-*.md
+archive/CARD-*.md
+shared/.pending_*
+shared/acks/
+shared/*.pid
+shared/.gates-trigger.log
+shared/watcher.log
+shared/watcher.exit.log
+shared/watcher.heartbeat
+shared/watcher.main-tick
+shared/.status_report.md
+trace/*.jsonl
+logs/
+
+# Generated research notes from local/private source materials
+knowledge/private-*.md
